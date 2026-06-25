@@ -1,0 +1,84 @@
+﻿@model Caso1KevinVargas.BLL.Dtos.VehiculoDTO
+
+@{
+    ViewData["Title"] = "Crear Vehículo";
+}
+
+<div class="modal fade" id="modalCrearVehiculo" tabindex="-1">
+
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    Crear Vehículo
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body">
+
+                <div class="mb-3">
+                    <label>Cliente</label>
+
+                    <select id="Cliente"
+                            class="form-select">
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label>Placa</label>
+
+                    <input type="text"
+                           id="txtPlaca"
+                           class="form-control"
+                           maxlength="6"
+                           placeholder="ABS234"
+                           oninput="this.value = this.value.toUpperCase()">
+
+                </div>
+
+                <div class="mb-3">
+                    <label>Marca</label>
+
+                    <input type="text"
+                           id="txtMarca"
+                           class="form-control"
+                           maxlength="10"
+                           onkeypress="soloLetras(event)">
+                </div>
+
+                <div class="mb-3">
+                    <label>Modelo</label>
+
+                    <input type="text"
+                           id="txtModelo"
+                           class="form-control"
+                           maxlength="10"
+                           onkeypress="soloLetras(event)">
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Cancelar
+                </button>
+
+                <button type="button"
+                        class="btn btn-primary"
+                        onclick="crearVehiculo()">
+                    Guardar
+                </button>
+
+            </div>
+        </div>
+    </div>
+</div>

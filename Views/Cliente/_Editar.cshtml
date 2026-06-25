@@ -1,0 +1,79 @@
+﻿<div class="modal fade" id="modalEditarCliente" tabindex="-1">
+
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    Editar Cliente
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body">
+
+                <input type="hidden"
+                       id="txtIdClienteEdit">
+
+                <div class="mb-3">
+                    <label>Identificación</label>
+
+                    <input type="text"
+                           id="txtIdentificacionEdit"
+                           class="form-control"
+                           maxlength="9"
+                           oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                </div>
+
+                <div class="mb-3">
+                    <label>Nombre</label>
+
+                    <input type="text"
+                           id="txtNombreEdit"
+                           class="form-control"
+                           maxlength="30"
+                           onkeypress="soloLetras(event)">
+                </div>
+
+                <div class="mb-3">
+                    <label>Apellido</label>
+
+                    <input type="text"
+                           id="txtApellidoEdit"
+                           class="form-control"
+                           maxlength="40"
+                           onkeypress="soloLetras(event)">
+                </div>
+
+                <div class="mb-3">
+                    <label>Fecha Nacimiento</label>
+
+                    <input type="date"
+                           id="txtFechaNacimientoEdit"
+                           class="form-control">
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Cancelar
+                </button>
+
+                <button type="button"
+                        class="btn btn-warning"
+                        onclick="actualizarCliente()">
+                    Actualizar
+                </button>
+
+            </div>
+        </div>
+    </div>
+</div>

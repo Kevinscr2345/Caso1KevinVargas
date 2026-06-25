@@ -1,0 +1,81 @@
+﻿@model Caso1KevinVargas.BLL.Dtos.ClienteDTO
+
+@{
+    ViewData["Title"] = "Crear Cliente";
+}
+
+<div class="modal fade" id="modalCrearCliente" tabindex="-1">
+
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    Crear Cliente
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body">
+
+                <div class="mb-3">
+                    <label>Identificación</label>
+
+                    <input type="text"
+                           id="txtIdentificacion"
+                           class="form-control"
+                           maxlength="9"
+                           oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                           
+                </div>
+
+                <div class="mb-3">
+                    <label>Nombre</label>
+
+                    <input type="text"
+                           id="txtNombre"
+                           class="form-control"
+                           maxlength="30"
+                           onkeypress="soloLetras(event)">
+                </div>
+
+                <div class="mb-3">
+                    <label>Apellido</label>
+
+                    <input type="text"
+                           id="txtApellido"
+                           class="form-control"
+                           maxlength="40"
+                           onkeypress="soloLetras(event)">
+                </div>
+
+                <div class="mb-3">
+                    <label>Fecha Nacimiento</label>
+
+                    <input type="date"
+                           id="txtFechaNacimiento"
+                           class="form-control">
+                </div>
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Cancelar
+                </button>
+
+                <button type="button"
+                        class="btn btn-primary"
+                        onclick="crearCliente()">
+                    Guardar
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

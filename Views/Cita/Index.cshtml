@@ -1,0 +1,45 @@
+﻿@using Caso1KevinVargas.BLL.Dtos
+@model List<CitaDTO>
+
+@{
+    ViewData["Title"] = "Citas";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between mb-3">
+
+        <h2>Citas</h2>
+
+        <button class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#modalCrearCita">
+            Nueva Cita
+        </button>
+
+    </div>
+
+    <table id="tblCitas"
+           class="table table-striped"
+           style="width:100%">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>Placa</th>
+                <th>Fecha</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+</div>
+
+@await Html.PartialAsync("_Create")
+@await Html.PartialAsync("_Editar")
+
+@section Scripts {
+    <script src="~/js/cita.js"></script>
+}

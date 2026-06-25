@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Caso1KevinVargas.BLL/Caso1KevinVargas.BLL.csproj" />
+  <Project Path="../Caso1KevinVargas.DAL/Caso1KevinVargas.DAL.csproj" />
+  <Project Path="Caso1KevinVargas.csproj" />
+</Solution>
